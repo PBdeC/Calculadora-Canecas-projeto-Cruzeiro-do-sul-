@@ -1,0 +1,20 @@
+def calcular_preco_cupom(custo_material, mao_obra, margem_lucro):
+    custo_total = custo_material + mao_obra
+    preco_final = custo_total * (1 + margem_lucro / 100)
+    return preco_final
+
+def main():
+    print("Calculadora de Preço para Canecas Personalizadas")
+    try:
+        custo_material = float(input("Informe o custo do material (R$): "))
+        mao_obra = float(input("Informe o custo da mão de obra (R$): "))
+        margem_lucro = float(input("Informe a margem de lucro desejada (%) : "))
+    except ValueError:
+        print("Por favor, digite números válidos.")
+        return
+    
+    preco = calcular_preco_cupom(custo_material, mao_obra, margem_lucro)
+    print(f"\nPreço final sugerido: R$ {preco:.2f}")
+
+if __name__ == "__main__":
+    main()
