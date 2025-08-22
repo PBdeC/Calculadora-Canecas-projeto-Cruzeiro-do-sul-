@@ -18,3 +18,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+***Conteúdo gerado com ajuda do Chat GPT para criar um exemplo de projeto para validação da matéria da faculdade cruzeiro do sul aula de designe profissional***
